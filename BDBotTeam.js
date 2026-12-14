@@ -284,7 +284,7 @@ function start() {
 
   global.juwelMemory = { stats, format, cleanup: () => cleanup("ম্যানুয়াল"), limitMB, heapLimitMB };
 
-  log(`চালু ✅ | Credit: 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐ | বিডি বট টিম\n[BD Bot Team] ${format()} | সফট ${Math.round(SOFT * 100)}% / হার্ড ${Math.round(HARD * 100)}%` +
+  log(`চালু ✅ | Credit:@পিচ্ছি কং | বিডি বট টিম\n[BD Bot Team] ${format()} | সফট ${Math.round(SOFT * 100)}% / হার্ড ${Math.round(HARD * 100)}%` +
       (typeof global.gc === "function" ? "" : " | ⚠️ --expose-gc নেই (GC ক্লিন সীমিত)"));
 }
 
